@@ -1,0 +1,26 @@
+BitTools is a small Bitcoin toolbox for old and new phones and for payment terminals. It runs on Android 5 and newer and uses the Bitcoin Development Kit (BDK).
+
+The app is experimental and made for testing and learning. Do not use it with real funds.
+
+<b>Watch-only wallets</b>
+• Paste or scan a descriptor for mainnet, testnet3, testnet4 or signet
+• Balance and history from a public Electrum server, or from your own
+• Tables of receiving and change addresses that show which are used, including transactions in the mempool
+• PSBTs with one or more recipients, scanned from QR codes
+• Export as animated QR code for hardware wallets, file or text
+
+<b>Test mnemonics</b>
+• Make 12 or 24 words from coins, dice, poker cards, Piacentine cards or tarot, with the TRMG methods
+• Save them encrypted, derive descriptors and addresses
+• Generate BIP85 child mnemonics
+• Enter 12 or 24 words with completion from the English BIP39 list
+• Find all possible last words, or repair a wrong checksum
+• Scan a PSBT, see its inputs, outputs and change as a graph, and sign it
+
+The mnemonic tools are ONLY for testnet and signet. Do not use them with real funds.
+
+<b>Thermal printing</b>
+• Print addresses, address tables, descriptors, balances, PSBTs and mnemonics
+• Prints through the thprnt app, over Bluetooth or over the network
+
+No accounts, no ads, no tracking.

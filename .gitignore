@@ -1,0 +1,10 @@
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.keystore
+*.jks
+# Built by scripts/build-bdk.sh; F-Droid does not accept ready-made libraries in the source.
+bdk/src/main/jniLibs/
+dist/

@@ -1,0 +1,111 @@
+| Position | Candle Color | Cryptomancer | Realm |
+| North | White | Alan Turing | Father of the Computable Mysteries |
+| NNE | Silver | Claude Shannon | Archon of Information Theory |
+| NE | Gold | Whitfield Diffie | Herald of the Public Key |
+| ENE | Orange | Martin Hellman | Keeper of the Exponential Veil |
+| East | Red | Ron Rivest | First Blade of RSA |
+| ESE | Crimson | Adi Shamir | Second Blade of RSA |
+| SE | Dark Blue | Leonard Adleman | Third Blade of RSA |
+| SSE | Violet | Ralph Merkle | Architect of the Hash Tree |
+| South | Green | Bruce Schneier | Sentinel of the Applied Arts |
+| SSW | Cyan | Phil Zimmermann | Liberator of the Pretty Good Secret |
+| SW | Yellow | Moxie Marlinspike | Whisperer of the Signal Fire |
+| WSW | Black | Satoshi Nakamoto | The Unnamed One, Weaver of Chains |
+| Tier | Cards | Count | Bits per Draw | Arcane Meaning |
+| I — The Mundane Veil | All Minor Arcana + The Fool through The Chariot (0–VII) | **64** | **6 bits** | The rich chaos of earthly experience |
+| II — The Hidden Path | Strength through The Devil (VIII–XV) | **8** | **3 bits** | The trials of transformation |
+| III — The Celestial Fire | The Tower through The Sun (XVI–XIX) | **4** | **2 bits** | The great upheavals of fate |
+| IV — The Absolute | Judgement and The World (XX–XXI) | **2** | **1 bit** | The indivisible forces of ending and completion |
+| Card | Value | Bits (6) |
+| 0 The Fool | 0 | 000000 |
+| I The Magician | 1 | 000001 |
+| II The High Priestess | 2 | 000010 |
+| III The Empress | 3 | 000011 |
+| IV The Emperor | 4 | 000100 |
+| V The Hierophant | 5 | 000101 |
+| VI The Lovers | 6 | 000110 |
+| VII The Chariot | 7 | 000111 |
+| Suit | Rank | Value | Bits (6) |
+| Wands | Ace | 8 | 001000 |
+| Wands | 2 | 9 | 001001 |
+| Wands | 3 | 10 | 001010 |
+| Wands | 4 | 11 | 001011 |
+| Wands | 5 | 12 | 001100 |
+| Wands | 6 | 13 | 001101 |
+| Wands | 7 | 14 | 001110 |
+| Wands | 8 | 15 | 001111 |
+| Wands | 9 | 16 | 010000 |
+| Wands | 10 | 17 | 010001 |
+| Wands | Page | 18 | 010010 |
+| Wands | Knight | 19 | 010011 |
+| Wands | Queen | 20 | 010100 |
+| Wands | King | 21 | 010101 |
+| Cups | Ace | 22 | 010110 |
+| Cups | 2 | 23 | 010111 |
+| Cups | 3 | 24 | 011000 |
+| Cups | 4 | 25 | 011001 |
+| Cups | 5 | 26 | 011010 |
+| Cups | 6 | 27 | 011011 |
+| Cups | 7 | 28 | 011100 |
+| Cups | 8 | 29 | 011101 |
+| Cups | 9 | 30 | 011110 |
+| Cups | 10 | 31 | 011111 |
+| Cups | Page | 32 | 100000 |
+| Cups | Knight | 33 | 100001 |
+| Cups | Queen | 34 | 100010 |
+| Cups | King | 35 | 100011 |
+| Swords | Ace | 36 | 100100 |
+| Swords | 2 | 37 | 100101 |
+| Swords | 3 | 38 | 100110 |
+| Swords | 4 | 39 | 100111 |
+| Swords | 5 | 40 | 101000 |
+| Swords | 6 | 41 | 101001 |
+| Swords | 7 | 42 | 101010 |
+| Swords | 8 | 43 | 101011 |
+| Swords | 9 | 44 | 101100 |
+| Swords | 10 | 45 | 101101 |
+| Swords | Page | 46 | 101110 |
+| Swords | Knight | 47 | 101111 |
+| Swords | Queen | 48 | 110000 |
+| Swords | King | 49 | 110001 |
+| Pentacles | Ace | 50 | 110010 |
+| Pentacles | 2 | 51 | 110011 |
+| Pentacles | 3 | 52 | 110100 |
+| Pentacles | 4 | 53 | 110101 |
+| Pentacles | 5 | 54 | 110110 |
+| Pentacles | 6 | 55 | 110111 |
+| Pentacles | 7 | 56 | 111000 |
+| Pentacles | 8 | 57 | 111001 |
+| Pentacles | 9 | 58 | 111010 |
+| Pentacles | 10 | 59 | 111011 |
+| Pentacles | Page | 60 | 111100 |
+| Pentacles | Knight | 61 | 111101 |
+| Pentacles | Queen | 62 | 111110 |
+| Pentacles | King | 63 | 111111 |
+| Card | Value | Bits (3) |
+| VIII Strength | 0 | 000 |
+| IX The Hermit | 1 | 001 |
+| X Wheel of Fortune | 2 | 010 |
+| XI Justice | 3 | 011 |
+| XII The Hanged Man | 4 | 100 |
+| XIII Death | 5 | 101 |
+| XIV Temperance | 6 | 110 |
+| XV The Devil | 7 | 111 |
+| Card | Value | Bits (2) |
+| XVI The Tower | 0 | 00 |
+| XVII The Star | 1 | 01 |
+| XVIII The Moon | 2 | 10 |
+| XIX The Sun | 3 | 11 |
+| Card | Value | Bits (1) |
+| XX Judgement | 0 | 0 |
+| XXI The World | 1 | 1 |
+| Draw | Card Drawn | Tier | Bits Given | Bit Sequence So Far |
+| 1st | 5 of Cups (value 26) | I | 011010 | `011010` (6 bits) |
+| 2nd | The Tower (value 0) | III | 00 | `01101000` (8 bits) |
+| 3rd | The Hermit (value 1) | II | 001 | `01101000001` (11 bits ✓) |
+| Tier | Cards | Bits | Probability | Expected bits |
+| I | 64 | 6 | 64/78 ≈ 0.821 | 4.923 |
+| II | 8 | 3 | 8/78 ≈ 0.103 | 0.308 |
+| III | 4 | 2 | 4/78 ≈ 0.051 | 0.103 |
+| IV | 2 | 1 | 2/78 ≈ 0.026 | 0.026 |
+| **Total** | **78** | | | **≈ 5.36 bits/draw** |
